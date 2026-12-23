@@ -26,10 +26,15 @@ redirect_from:
 * Teaching Assistant - Beijing Normal-Hong Kong Baptist University, 2026
 * Research Assistant - Hong Kong University of Science and Technology, 2025 -->
 
-## Education
+<!-- ## Education
 * Ph.D. in Actuarial Science and Quantitative Finance - University of Waterloo (Supervisor: <a href="https://uwaterloo.ca/statistics-and-actuarial-science/people-profiles/chengguo-weng" target="_blank">Chengguo Weng</a> and Co-supervisor: <a href="https://uwaterloo.ca/statistics-and-actuarial-science/profiles/david-saunders" target="_blank">David Saunders</a>), Present
 * M.Phil. in Financial Technology - Hong Kong University of Science and Technology (Supervisor: <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/KWOK-YUEKUEN/maykwok" target="_blank">Yue Kuen Kwok</a> and Co-supervisor: <a href="https://sunyinggilly.github.io/" target="_blank">Ying Sun</a>), 2025
-* B.Sc. in Financial Mathematics - Hong Kong Baptist University, 2023
+* B.Sc. in Financial Mathematics - Hong Kong Baptist University, 2023 -->
+
+## Education
+- Ph.D. in Actuarial Science and Quantitative Finance - University of Waterloo, Present<br>(Supervisor: <a href="https://uwaterloo.ca/statistics-and-actuarial-science/people-profiles/chengguo-weng" target="_blank">Chengguo Weng</a> and Co-supervisor: <a href="https://uwaterloo.ca/statistics-and-actuarial-science/profiles/david-saunders" target="_blank">David Saunders</a>)
+- M.Phil. in Financial Technology - Hong Kong University of Science and Technology, 2025<br>(Supervisor: <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/KWOK-YUEKUEN/maykwok" target="_blank">Yue Kuen Kwok</a> and Co-supervisor: <a href="https://sunyinggilly.github.io/" target="_blank">Ying Sun</a>)
+- B.Sc. in Financial Mathematics - Hong Kong Baptist University, 2023
 
 ## Research Interests
 Actuarial science; Quantitative risk management; Computational finance
