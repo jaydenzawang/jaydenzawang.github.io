@@ -19,8 +19,7 @@ redirect_from:
 
 ## Contacts
 * Email: zwang033@connect.hkust-gz.edu.cn 
-<!-- * Office: 
-* Address:  -->
+
 
 <!-- ## Academic Appointment
 * Teaching Assistant - Beijing Normal-Hong Kong Baptist University, 2026
